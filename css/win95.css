@@ -91,11 +91,11 @@ img { image-rendering: pixelated; display: block; }
   inset: 0;
   bottom: 40px; /* 给 taskbar 留位置 */
   overflow: hidden;
-  background: var(--teal);
-  /* 轻微像素网格纹理 */
-  background-image: repeating-linear-gradient(
-      0deg, transparent, transparent 7px, rgba(0,0,0,.02) 7px, rgba(0,0,0,.02) 8px),
-    repeating-linear-gradient(90deg, transparent, transparent 7px, rgba(255,255,255,.02) 7px, rgba(255,255,255,.02) 8px);
+  background-color: var(--teal);
+  background-image: url('../img/desktop-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 .desktop.is-mobile {
   position: static;
