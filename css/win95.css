@@ -532,15 +532,11 @@ label.field-label { font-family: var(--font-ui); font-size: 12px; display: block
   align-items: center;
 }
 
-/* start 按钮四色像素 logo */
+/* start 按钮 Windows 95 logo */
 .taskbar .start-btn .logo {
-  width: 8px; height: 8px;
-  background: var(--pixel-red);
-  box-shadow:
-    9px 0 0 var(--pixel-green),
-    0 9px 0 var(--pixel-blue),
-    9px 9px 0 var(--pixel-yellow);
+  width: 18px; height: 18px;
   flex-shrink: 0;
+  image-rendering: pixelated;
 }
 
 /* 标题栏窗口图标 */
@@ -605,3 +601,14 @@ label.field-label { font-family: var(--font-ui); font-size: 12px; display: block
 .article-body table { border-collapse: collapse; width: 100%; margin: 1em 0; }
 .article-body th, .article-body td { border: 1px solid var(--bevel-in); padding: 6px 9px; font-size: 13px; text-align: left; }
 .article-body th { background: var(--gray-light); }
+
+/* ---------- 图标 ---------- */
+.win-btn .btn-ic {
+  width: 14px; height: 14px;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+}
+.taskbar .tray-icon {
+  width: 16px; height: 16px;
+  image-rendering: pixelated;
+}

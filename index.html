@@ -12,17 +12,17 @@
 <body>
   <div class="desktop" id="desktop">
     <div class="desktop-icons">
-  <div class="desk-icon" data-open="welcome"><span class="ic">🖥️</span><span class="label">Welcome.exe</span></div>
-  <div class="desk-icon" data-open="blog"><span class="ic">📁</span><span class="label">My Blog</span></div>
-  <div class="desk-icon" data-open="about"><span class="ic">📄</span><span class="label">About.txt</span></div>
-  <div class="desk-icon" data-open="contact"><span class="ic">✉️</span><span class="label">Contact.exe</span></div>
-  <div class="desk-icon" data-open="sysinfo"><span class="ic">💾</span><span class="label">System</span></div>
+  <div class="desk-icon" data-open="welcome"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/windows-95.png" alt=""><span class="label">Welcome.exe</span></div>
+  <div class="desk-icon" data-open="blog"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/folder-invoices.png" alt=""><span class="label">My Blog</span></div>
+  <div class="desk-icon" data-open="about"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/document.png" alt=""><span class="label">About.txt</span></div>
+  <div class="desk-icon" data-open="contact"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/new-post.png" alt=""><span class="label">Contact.exe</span></div>
+  <div class="desk-icon" data-open="sysinfo"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/save.png" alt=""><span class="label">System</span></div>
 </div>
 
     <!-- ============ Welcome.exe ============ -->
 <div class="window" data-window="welcome" style="left:90px; top:36px; width:600px;">
   <div class="titlebar">
-    <span class="win-icon">🖥️</span>
+    <img class="win-icon" src="/BIOpolarTraitAnxiety/img/icons/windows-95.png" alt="">
     <span class="title">Welcome.exe</span>
     <div class="controls">
       <button class="min" aria-label="Minimize">_</button>
@@ -40,8 +40,8 @@
     </div>
 
     <div style="display:flex; gap:10px; flex-wrap:wrap; margin:14px 0;">
-      <button class="win-btn primary" data-open="blog">📁 Explore Portfolio</button>
-      <button class="win-btn" data-open="contact">✉️ Contact Us</button>
+      <button class="win-btn primary" data-open="blog"><img class="btn-ic" src="/BIOpolarTraitAnxiety/img/icons/folder-invoices.png" alt=""> Explore Portfolio</button>
+      <button class="win-btn" data-open="contact"><img class="btn-ic" src="/BIOpolarTraitAnxiety/img/icons/new-post.png" alt=""> Contact Us</button>
     </div>
 
     <div class="inset" style="background:var(--gray); padding:10px 12px; margin-top:8px;">
@@ -53,7 +53,7 @@
 <!-- ============ My Blog (文章列表) ============ -->
 <div class="window" data-window="blog" style="left:720px; top:110px; width:520px;">
   <div class="titlebar">
-    <span class="win-icon">📁</span>
+    <img class="win-icon" src="/BIOpolarTraitAnxiety/img/icons/folder-invoices.png" alt="">
     <span class="title">My Blog</span>
     <div class="controls">
       <button class="min" aria-label="Minimize">_</button>
@@ -81,7 +81,7 @@
 <!-- ============ About.txt ============ -->
 <div class="window" data-window="about" style="left:180px; top:150px; width:480px;">
   <div class="titlebar">
-    <span class="win-icon">📄</span>
+    <img class="win-icon" src="/BIOpolarTraitAnxiety/img/icons/document.png" alt="">
     <span class="title">About.txt</span>
     <div class="controls">
       <button class="min" aria-label="Minimize">_</button>
@@ -105,7 +105,7 @@
 <!-- ============ Contact.exe ============ -->
 <div class="window" data-window="contact" style="left:250px; top:190px; width:420px;">
   <div class="titlebar">
-    <span class="win-icon">✉️</span>
+    <img class="win-icon" src="/BIOpolarTraitAnxiety/img/icons/new-post.png" alt="">
     <span class="title">Contact.exe</span>
     <div class="controls">
       <button class="min" aria-label="Minimize">_</button>
@@ -122,7 +122,7 @@
       <input class="win-field" type="text" placeholder="Your name">
       <label class="field-label">Message</label>
       <textarea class="win-field" rows="3" placeholder="Type a message..."></textarea>
-      <button class="win-btn primary" style="align-self:flex-start;">📨 Send Message</button>
+      <button class="win-btn primary" style="align-self:flex-start;"><img class="btn-ic" src="/BIOpolarTraitAnxiety/img/icons/new-post.png" alt=""> Send Message</button>
     </div>
   </div>
 </div>
@@ -130,7 +130,7 @@
 <!-- ============ System Info ============ -->
 <div class="window" data-window="sysinfo" style="left:400px; top:260px; width:340px;">
   <div class="titlebar">
-    <span class="win-icon">ℹ️</span>
+    <img class="win-icon" src="/BIOpolarTraitAnxiety/img/icons/info.png" alt="">
     <span class="title">System Information</span>
     <div class="controls">
       <button class="min" aria-label="Minimize">_</button>
@@ -155,23 +155,23 @@
   </div>
   <div class="taskbar" role="toolbar" aria-label="Taskbar">
   <button class="start-btn" aria-label="Start menu">
-    <span class="logo" aria-hidden="true"></span>Start
+    <img class="logo" src="/BIOpolarTraitAnxiety/img/icons/windows-95.png" alt="">Start
   </button>
   <div class="task-area" id="task-area"></div>
   <div class="tray">
-    <span class="tray-icon" aria-hidden="true">🔊</span>
+    <img class="tray-icon" src="/BIOpolarTraitAnxiety/img/icons/high-volume.png" alt="">
     <span class="clock"></span>
   </div>
 </div>
 
   <div class="startmenu" id="startmenu">
   <div class="sm-banner">BIOTA STUDIO</div>
-  <div class="sm-item" data-open="welcome"><span class="ic">🖥️</span>Welcome</div>
-  <div class="sm-item" data-open="blog"><span class="ic">📁</span>My Blog</div>
-  <div class="sm-item" data-open="about"><span class="ic">📄</span>About</div>
-  <div class="sm-item" data-open="contact"><span class="ic">✉️</span>Contact</div>
+  <div class="sm-item" data-open="welcome"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/windows-95.png" alt="">Welcome</div>
+  <div class="sm-item" data-open="blog"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/folder-invoices.png" alt="">My Blog</div>
+  <div class="sm-item" data-open="about"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/document.png" alt="">About</div>
+  <div class="sm-item" data-open="contact"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/new-post.png" alt="">Contact</div>
   <div class="sm-sep"></div>
-  <div class="sm-item" data-open="sysinfo"><span class="ic">ℹ️</span>System Info</div>
+  <div class="sm-item" data-open="sysinfo"><img class="ic" src="/BIOpolarTraitAnxiety/img/icons/info.png" alt="">System Info</div>
 </div>
 
   
